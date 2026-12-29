@@ -16,6 +16,24 @@ test("Remplacer œ", () => {
     expect(simplifierTitre("Une œuvre parfaite")).toBe("une oeuvre parfaite");
 });
 
+test("Supprimer virgule", () => {
+    expect(simplifierTitre("Bob, merci beaucoup")).toBe("bob merci beaucoup");
+});
+
+test("Supprimer point", () => {
+    expect(simplifierTitre("Le titre du livre.")).toBe("le titre du livre");
+});
+
+test("Supprimer point d'exclamation", () => {
+    expect(simplifierTitre("Je suis content !")).toBe("je suis content");
+});
+
+test("Supprimer point d'interogation", () => {
+    expect(simplifierTitre("Est-ce que ceci est un titre ?")).toBe("est-ce que ceci est un titre");
+});
+
+//ERREUR
+
 test("titre vide", () => {
     expect(() => simplifierTitre("")).toThrow("Titre invalide");
 });
