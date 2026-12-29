@@ -1,19 +1,15 @@
-DROP TABLE IF EXISTS Entree;
-DROP TABLE IF EXISTS Livre;
-DROP TABLE IF EXISTS Chanson;
-
-CREATE TABLE Livre (
+CREATE TABLE IF NOT EXISTS Livre (
     id_livre        INTEGER PRIMARY KEY,
     titre           TEXT NOT NULL CHECK (length(titre) <= 100)
 ) STRICT;
 
-CREATE TABLE Chanson (
+CREATE TABLE IF NOT EXISTS Chanson (
     id_chanson      INTEGER PRIMARY KEY,
     titre           TEXT NOT NULL CHECK  (length(titre) <= 100),
     titre_simplifie TEXT NOT NULL CHECK  (length(titre_simplifie) <= 100)
 ) STRICT;
 
-CREATE TABLE Entree (
+CREATE TABLE IF NOT EXISTS Entree (
     id_livre        INTEGER NOT NULL,
     id_chanson      INTEGER NOT NULL,
     num_chanson     INTEGER NOT NULL CHECK (num_chanson > 0),
