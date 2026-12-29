@@ -24,5 +24,9 @@
   "homepage": "https://github.com/Joel-Nchuisseu/Hymns_Matcher#readme",
   "devDependencies": {
     "jest": "^30.5.2"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "csv-parser": "^3.2.1"
   }
 }
