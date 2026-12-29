@@ -1,0 +1,32 @@
+{
+  "name": "hymnsmatcher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joel-Nchuisseu/Hymns_Matcher.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Joel-Nchuisseu/Hymns_Matcher/issues"
+  },
+  "homepage": "https://github.com/Joel-Nchuisseu/Hymns_Matcher#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "csv-parser": "^3.2.1"
+  }
+}
