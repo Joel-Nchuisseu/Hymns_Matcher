@@ -1,7 +1,7 @@
 const db = require('./database.js');
 
 function ajouterLivre(titre) {
-    return db.prepare('INSERT INTO Livre (titre) VALUES (?)').get(titre);
+    return db.prepare('INSERT INTO Livre (titre) VALUES (?) RETURNING *').get(titre);
 }
 
 function getLivres() {
