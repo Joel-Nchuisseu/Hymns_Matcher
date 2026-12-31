@@ -1,7 +1,7 @@
 const express = require('express');
 const path = require('path');
 const routerLivres = require('./routes/routesLivres.js');
-const getDate = require('./db/date.js');
+const getDate = require('./utils/date.js');
 
 const app = express();
 const port = 3000;
