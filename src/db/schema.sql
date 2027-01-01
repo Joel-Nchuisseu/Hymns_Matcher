@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS Livre (
     id_livre        INTEGER PRIMARY KEY,
-    titre           TEXT NOT NULL CHECK (length(titre) <= 100)
+    titre           TEXT NOT NULL UNIQUE CHECK (length(titre) <= 100)
 ) STRICT;
 
 CREATE TABLE IF NOT EXISTS Chanson (
