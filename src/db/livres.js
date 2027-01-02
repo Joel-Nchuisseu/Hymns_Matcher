@@ -8,4 +8,8 @@ function getLivres() {
     return db.prepare('SELECT * FROM Livre').all();
 }
 
-module.exports = {ajouterLivre, getLivres};
+function getLivre(titre) {
+    return db.prepare('SELECT id_livre FROM livre WHERE titre = ?').get(titre);
+}
+
+module.exports = {ajouterLivre, getLivres, getLivre};

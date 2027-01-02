@@ -15,10 +15,10 @@ router.get('/', (req,res) => {
 });
 
 router.post('/', (req,res) => {
-    const titre = (req.body?.titre || "");
-    if ( typeof titre !== "string" || titre.trim().length > 100 || titre.trim() === "") return res.status(400).json({message: "Le titre est invalide"});
+    const titre = (req.body?.titre || "").trim();
+    if ( typeof titre !== "string" || titre.length > 100 || titre === "") return res.status(400).json({message: "Le titre est invalide"});
     try {
-        const resultat = ajouterLivre(titre.trim());
+        const resultat = ajouterLivre(titre);
         console.log(`[${getDate()}] Ajout d'un livre : { id_livre: ${resultat.id_livre}, titre: "${resultat.titre}" }`);
         res.status(201).json(resultat); 
     } catch (err) {

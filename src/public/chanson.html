@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hymns Matcher</title>
+</head>
+<body>
+    <div>
+        <nav>
+            <a href="./index.html">Ajouter un livre</a>
+        </nav>
+        <hr>
+    </div>
+    <div>
+        <h1>Ajouter une chanson</h1>
+        <form id="form-chanson">
+            <label for="titre-chanson">Entrez le titre de la chanson:</label>
+            <input type="text" id="titre-chanson" name="titre-chanson" required>
+            <br><br>
+            <label for="numero">Entrez le numéro:</label>
+            <input type="number" id="numero" name="numero" min="1" required>
+            <br><br>
+            <p>Choisissez un livre:</p>               
+            <table id="tab-livre">
+                <p id="tab-message"></p>
+            </table>
+            <br>
+            <button type="submit">Ajouter</button>
+            <p id="form-message"></p>
+        </form>
+    </div>
+    <script src="appChanson.js" defer></script>
+</body>
+</html>

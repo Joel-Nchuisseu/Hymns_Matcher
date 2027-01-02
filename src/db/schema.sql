@@ -11,8 +11,8 @@ CREATE TABLE IF NOT EXISTS Chanson (
 
 CREATE TABLE IF NOT EXISTS Entree (
     id_livre        INTEGER NOT NULL,
-    id_chanson      INTEGER NOT NULL,
     num_chanson     INTEGER NOT NULL CHECK (num_chanson > 0),
+    id_chanson      INTEGER NOT NULL,
 
     CONSTRAINT fk_entree_id_livre FOREIGN KEY (id_livre) REFERENCES Livre,
     CONSTRAINT fk_entree_id_chanson FOREIGN KEY (id_chanson) REFERENCES Chanson,

@@ -9,10 +9,10 @@ async function afficherLivres() {
     listeMessage.innerHTML = "";
     try {
         const res = await fetch("/api/livres");
-        const livres = await res.json();
         if (res.ok) {
+            const livres = await res.json();
             if (livres.length === 0) {
-                listeMessage.textContent = "Aucun livre enregistré"
+                listeMessage.textContent = "Aucun livre enregistré";
             } else {
                 for (const l of livres) {
                     const li = document.createElement("li");
